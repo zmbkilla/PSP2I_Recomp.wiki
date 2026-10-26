@@ -2,7 +2,7 @@
 
 ## Overview
 
-Fox's RPCN server is still down, so we'll be using my server for now to allow testing of **PSP2i Recomp online functionality**.
+We'll be using my server for now to allow testing of **PSP2i Recomp online functionality**.
 
 ## Configuration
 
