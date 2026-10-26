@@ -26,4 +26,4 @@ Save the file after making these changes.
 
 ## Future Plans
 
-The long-term goal is to support multiple RPCN servers while maintaining a **single shared SEGA server** for PSP2i Recomp. This would allow players to use different RPCN instances while connecting to the same SEGA server for online functionality.
+The long-term goal is to support multiple RPCN servers while maintaining a **single shared SEGA server** for PSP2i. This would allow players to use different RPCN instances while connecting to the same SEGA server for online functionality.
