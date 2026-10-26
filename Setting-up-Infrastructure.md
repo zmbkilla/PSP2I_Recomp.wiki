@@ -22,6 +22,7 @@ Save the file after making these changes.
 - Full functionality and support are not guaranteed.
 - The server may be unavailable or reset at any time.
 - Please report any issues encountered during testing.
+- **Remember your login username!** Your RPCN login username is tied to your player ID on the SEGA server. Keep it consistent and avoid changing it, as it may affect your player identity in-game.
 
 ## Future Plans
 
